@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Erdős Problem #910 — M. E. Rudin (1958) Theorem in Lean 4 (JSP-000755)"
+message: "If you reference this Lean 4 formalization, please cite this repository and its Palomar Registry entry."
+type: software
+authors:
+  - family-names: Iqbal
+    given-names: Rahim
+    website: "https://rahimiqbal.com"
+repository-code: "https://github.com/abdulrahimiqbal/jsp-000755-erdos910"
+url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000074&version=1"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-19"
+keywords:
+  - lean4
+  - mathlib
+  - formal-verification
+  - erdos-problems

@@ -1,5 +1,9 @@
 # Erdős Problem #910 — M. E. Rudin (1958) Theorem in Lean 4 (`JSP-000755`)
 
+[![Palomar Mechanical Preflight](https://github.com/abdulrahimiqbal/jsp-000755-erdos910/actions/workflows/palomar-preflight.yml/badge.svg)](https://github.com/abdulrahimiqbal/jsp-000755-erdos910/actions/workflows/palomar-preflight.yml)
+[![Palomar Registry](https://img.shields.io/badge/Palomar_Registry-PALOMAR--2026--12--18--000074-047857)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000074&version=1)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 A complete, self-contained, sorry-free Lean `v4.36.0` + Mathlib formalization of Mary Ellen Rudin's 1958 theorem (*Fund. Math.* 46, 15–24), disproving under the Continuum Hypothesis Erdős's 1944 conjecture (*Bull. Amer. Math. Soc.* 50, p. 443) that every connected subset $C$ of the plane contains a nontrivial connected subset $C'$ with $|C \setminus C'| = \mathfrak{c}$.
 
 ## Main Theorems
